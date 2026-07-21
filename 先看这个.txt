@@ -1,0 +1,11 @@
+请直接看这个文件：
+
+数值计算方法闭卷复习资料_可阅读版.docx
+
+这份是新的可阅读 Word 版，公式已经改成正常显示，不依赖 Markdown 或 LaTeX 渲染。
+
+旧 Markdown 已经放到：
+
+旧版Markdown_先不用看
+
+不要再优先看旧 Markdown。
